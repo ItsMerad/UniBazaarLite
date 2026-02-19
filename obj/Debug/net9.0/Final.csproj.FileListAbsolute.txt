@@ -1,0 +1,196 @@
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/bin/Debug/net9.0/appsettings.Development.json
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/bin/Debug/net9.0/appsettings.json
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/bin/Debug/net9.0/Final.staticwebassets.runtime.json
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/bin/Debug/net9.0/Final.staticwebassets.endpoints.json
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/bin/Debug/net9.0/Final
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/bin/Debug/net9.0/Final.deps.json
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/bin/Debug/net9.0/Final.runtimeconfig.json
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/bin/Debug/net9.0/Final.dll
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/bin/Debug/net9.0/Final.pdb
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/Final.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/Final.AssemblyInfoInputs.cache
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/Final.AssemblyInfo.cs
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/Final.csproj.CoreCompileInputs.cache
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/Final.MvcApplicationPartsAssemblyInfo.cache
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/Final.RazorAssemblyInfo.cache
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/Final.RazorAssemblyInfo.cs
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/scopedcss/Pages/Shared/_Layout.cshtml.rz.scp.css
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/scopedcss/bundle/Final.styles.css
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/scopedcss/projectbundle/Final.bundle.scp.css
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/lajz593lvi-b9sayid5wm.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/v84khbfj3i-xtxxf3hu2r.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/h771ldxomv-bqjiyaj88i.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/ur2gmu8fzm-c2jlpeoesf.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/jafjoph5mu-erw9l3u2r3.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/0fdy5yltx3-aexeepp0ev.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/p2aarmj1yz-d7shbmvgxk.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/dyr08upa2u-ausgxo2sd3.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/mujtiatqdj-k8d9w2qqmf.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/5rj4jsd7li-cosvhxvwiu.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/12vvkbshop-ub07r2b239.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/hjywl9b80h-fvhpjtyr6v.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/ho1yp7jgrw-b7pk76d08c.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/8s5dpjluov-fsbi9cje9m.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/4k3rss6p4m-rzd6atqjts.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/06tlnurxqc-ee0r1s7dh0.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/obvec3i7na-dxx9fxp4il.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/x5q39ecbf0-jd9uben2k1.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/9cdw69vga7-khv3u5hwcm.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/cswxau9qyg-r4e9w2rdcm.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/dg79qjicyn-lcd1t2u6c8.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/3nw5eracfl-c2oey78nd0.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/31vu3n8qrs-tdbxkamptv.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/muv8dg69zz-j5mq2jizvt.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/jbbpdph8wu-06098lyss8.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/73w6s7vmaz-nvvlpmu67g.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/csl233h1t2-s35ty4nyc5.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/xmg6zmkadf-pj5nd1wqec.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/kzb1w7qcqx-46ein0sx1k.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/euwccd6ogv-v0zj4ognzu.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/k1b3zzskgc-37tfw0ft22.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/rjd5xblgnx-hrwsygsryq.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/cx1y12ppfq-pk9g2wxc8p.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/dg7kymgl4s-ft3s53vfgj.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/bv6gc0zcb3-6cfz1n2cew.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/0o3lyw0bn7-6pdc2jztkx.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/uiphc4jpks-493y06b0oq.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/6i3xou0x5p-iovd86k7lj.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/wowg8cyh93-vr1egmr9el.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/1ded5eiz6l-kbrnm935zg.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/8tzwyn3ugz-jj8uyg4cgr.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/c4x0qg9u3h-y7v9cxd14o.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/14xp5b54y1-notf2xhcfb.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/019z62je9l-h1s4sie4z3.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/am3hyl74ao-63fj8s7r0e.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/jds6jm8dzg-0j3bgjxly4.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/6tr9wd8pj5-47otxtyo56.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/zihct0wxgm-4v8eqarkd7.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/puffnzcqo0-356vix0kms.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/2cvyo0s34o-83jwlth58m.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/n7brzyzzr0-mrlpezrjn3.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/8w29kmh11s-lzl9nlhx6b.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/wrd6xx755n-ag7o75518u.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/8hyimixfmc-x0q3zqp4vz.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/na840aihz0-0i3buxo5is.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/4lk27da97e-o1o13a6vjx.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/spb8dfbo2y-ttgo8qnofa.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/sx0i2aajph-2z0ns9nrw6.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/5y6m2xxo59-muycvpuwrr.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/bxth6afk3s-87fc7y1x7t.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/4ek0kb90uv-mlv21k5csn.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/staticwebassets.build.json
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/staticwebassets.development.json
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/staticwebassets/msbuild.Final.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/staticwebassets/msbuild.Final.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/staticwebassets/msbuild.build.Final.props
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.Final.props
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.Final.props
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/staticwebassets.pack.json
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/Final.dll
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/refint/Final.dll
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/Final.pdb
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/Final.genruntimeconfig.cache
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/ref/Final.dll
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/41njiy94zi-hn1p91fmc1.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/q9bx5nhv38-tsowwon0zu.gz
+/Users/mehmeterad/Desktop/24-25 bahar/Web Based /Final/obj/Debug/net9.0/compressed/vsbs9y9i9z-tsowwon0zu.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/bin/Debug/net9.0/appsettings.Development.json
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/bin/Debug/net9.0/appsettings.json
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/bin/Debug/net9.0/Final.staticwebassets.endpoints.json
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/bin/Debug/net9.0/Final.staticwebassets.runtime.json
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/bin/Debug/net9.0/Final
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/bin/Debug/net9.0/Final.deps.json
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/bin/Debug/net9.0/Final.runtimeconfig.json
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/bin/Debug/net9.0/Final.dll
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/bin/Debug/net9.0/Final.pdb
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/Final.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/Final.AssemblyInfoInputs.cache
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/Final.AssemblyInfo.cs
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/Final.csproj.CoreCompileInputs.cache
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/Final.MvcApplicationPartsAssemblyInfo.cache
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/Final.RazorAssemblyInfo.cache
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/Final.RazorAssemblyInfo.cs
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/scopedcss/Pages/Shared/_Layout.cshtml.rz.scp.css
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/scopedcss/bundle/Final.styles.css
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/scopedcss/projectbundle/Final.bundle.scp.css
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/lajz593lvi-b9sayid5wm.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/41njiy94zi-hn1p91fmc1.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/v84khbfj3i-xtxxf3hu2r.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/h771ldxomv-bqjiyaj88i.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/ur2gmu8fzm-c2jlpeoesf.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/jafjoph5mu-erw9l3u2r3.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/0fdy5yltx3-aexeepp0ev.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/p2aarmj1yz-d7shbmvgxk.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/dyr08upa2u-ausgxo2sd3.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/mujtiatqdj-k8d9w2qqmf.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/5rj4jsd7li-cosvhxvwiu.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/12vvkbshop-ub07r2b239.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/hjywl9b80h-fvhpjtyr6v.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/ho1yp7jgrw-b7pk76d08c.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/8s5dpjluov-fsbi9cje9m.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/4k3rss6p4m-rzd6atqjts.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/06tlnurxqc-ee0r1s7dh0.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/obvec3i7na-dxx9fxp4il.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/x5q39ecbf0-jd9uben2k1.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/9cdw69vga7-khv3u5hwcm.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/cswxau9qyg-r4e9w2rdcm.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/dg79qjicyn-lcd1t2u6c8.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/3nw5eracfl-c2oey78nd0.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/31vu3n8qrs-tdbxkamptv.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/muv8dg69zz-j5mq2jizvt.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/jbbpdph8wu-06098lyss8.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/73w6s7vmaz-nvvlpmu67g.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/csl233h1t2-s35ty4nyc5.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/xmg6zmkadf-pj5nd1wqec.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/kzb1w7qcqx-46ein0sx1k.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/euwccd6ogv-v0zj4ognzu.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/k1b3zzskgc-37tfw0ft22.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/rjd5xblgnx-hrwsygsryq.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/cx1y12ppfq-pk9g2wxc8p.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/dg7kymgl4s-ft3s53vfgj.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/bv6gc0zcb3-6cfz1n2cew.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/0o3lyw0bn7-6pdc2jztkx.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/uiphc4jpks-493y06b0oq.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/6i3xou0x5p-iovd86k7lj.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/wowg8cyh93-vr1egmr9el.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/1ded5eiz6l-kbrnm935zg.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/8tzwyn3ugz-jj8uyg4cgr.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/c4x0qg9u3h-y7v9cxd14o.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/14xp5b54y1-notf2xhcfb.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/019z62je9l-h1s4sie4z3.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/am3hyl74ao-63fj8s7r0e.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/jds6jm8dzg-0j3bgjxly4.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/6tr9wd8pj5-47otxtyo56.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/zihct0wxgm-4v8eqarkd7.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/puffnzcqo0-356vix0kms.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/2cvyo0s34o-83jwlth58m.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/n7brzyzzr0-mrlpezrjn3.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/8w29kmh11s-lzl9nlhx6b.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/wrd6xx755n-ag7o75518u.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/8hyimixfmc-x0q3zqp4vz.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/na840aihz0-0i3buxo5is.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/4lk27da97e-o1o13a6vjx.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/spb8dfbo2y-ttgo8qnofa.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/sx0i2aajph-2z0ns9nrw6.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/5y6m2xxo59-muycvpuwrr.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/bxth6afk3s-87fc7y1x7t.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/4ek0kb90uv-mlv21k5csn.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/q9bx5nhv38-tsowwon0zu.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/compressed/vsbs9y9i9z-tsowwon0zu.gz
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/staticwebassets.build.json
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/staticwebassets.development.json
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/staticwebassets/msbuild.Final.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/staticwebassets/msbuild.Final.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/staticwebassets/msbuild.build.Final.props
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.Final.props
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.Final.props
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/staticwebassets.pack.json
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/Final.dll
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/refint/Final.dll
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/Final.pdb
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/Final.genruntimeconfig.cache
+/Users/mehmeterad/Desktop/GitHub/Web Based /Final/obj/Debug/net9.0/ref/Final.dll
