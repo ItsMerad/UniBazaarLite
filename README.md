@@ -1,17 +1,27 @@
-# Event & Item Management Web Application
+# 🛒 UniBazaarLite: Event & Item Management
 
-ASP.NET Core 9.0 ile baştan sona inşa edilmiş, etkinlik ve ürün yönetimi için web tabanlı bir uygulamadır.
+![.NET](https://img.shields.io/badge/.NET-9.0-512BD4?style=for-the-badge&logo=dotnet)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-MVC%20%26%20Razor%20Pages-512BD4?style=for-the-badge&logo=dotnet)
+![License](https://img.shields.io/badge/License-Educational-green?style=for-the-badge)
 
-## 🎯 Proje Özellikleri
+**UniBazaarLite**, ASP.NET Core 9.0 kullanılarak inşa edilmiş, üniversite toplulukları veya küçük gruplar için tasarlanmış web tabanlı bir etkinlik ve ürün yönetim platformudur. Hem **MVC** hem de **Razor Pages** yaklaşımlarını bir arada sunan hibrit bir mimariye sahiptir.
 
-### Temel Fonksiyonlar
-- 🔐 **Kimlik Doğrulama**: Fake Auth middleware ile basitleştirilmiş authentication sistemi
-- 📅 **Etkinlik Yönetimi**: Etkinlikleri oluşturun, görüntüleyin ve bunlara kaydolun
-- 🛍️ **Ürün Yönetimi**: Ürünleri listeleme, oluşturma ve detay görüntüleme
-- 📸 **Fotoğraf Yükleme**: Ürünler için resim ekleme desteği
-- 📊 **Aktivite Günlüğü**: Tüm istekleri LogActivityFilter ile izleme
+---
 
-### Teknik Saçaklar
+## 🏗️ Mimari Yapı
+
+Proje, veriyi soyutlamak için **Repository Pattern** ve istek yönetimi için **Custom Middleware/Filters** kullanır.
+
+
+
+### 🎯 Temel Fonksiyonlar
+* 🔐 **Kimlik Doğrulama:** `FakeAuthMiddleware` ile basitleştirilmiş, cookie tabanlı güvenli geçiş sistemi.
+* 📅 **Etkinlik Yönetimi:** Razor Pages mimarisi ile etkinlik oluşturma, listeleme ve kayıt işlemleri.
+* 🛍️ **Ürün Yönetimi:** MVC Controller yapısı ile ürün CRUD işlemleri ve detay görüntüleme.
+* 📸 **Medya Desteği:** Ürünler için dinamik dosya yükleme ve `/wwwroot/uploads/` yönetimi.
+* 📊 **Aktivite Takibi:** `LogActivityFilter` ile tüm kullanıcı hareketlerinin izlenmesi.
+
+### Teknoloji Stack
 - **Framework**: ASP.NET Core 9.0
 - **Mimari**: MVC + Razor Pages
 - **Veri Depolama**: In-Memory Repositories (veritabanı olmadan)
